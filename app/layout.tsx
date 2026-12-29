@@ -97,7 +97,7 @@ export default function RootLayout({
                   image: "https://www.totymfinance.com/totym-finance-banner.jpg",
                   description:
                     "Professional bookkeeping with QuickBooks Online expertise, catch-up bookkeeping, payroll support, and tax-ready financials for small business owners.",
-                  telephone: "+1-513-360-8842",
+                  telephone: "+1-301-928-8165",
                   email: "yinks@totymservices.com",
                   sameAs: [
                     "https://www.linkedin.com/company/135325775/",
@@ -126,7 +126,7 @@ export default function RootLayout({
                   ],
                   contactPoint: {
                     "@type": "ContactPoint",
-                    telephone: "+1-513-360-8842",
+                    telephone: "+1-301-928-8165",
                     contactType: "sales and customer service",
                     email: "yinks@totymservices.com",
                     availableLanguage: "English",

@@ -128,8 +128,8 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a href="tel:+15133608842" className="hover:text-brand-navy">
-                  513-360-8842
+                <a href="tel:+13019288165" className="hover:text-brand-navy">
+                  301-928-8165
                 </a>
               </li>
               <li className="flex items-center gap-3">

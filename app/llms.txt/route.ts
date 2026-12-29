@@ -16,7 +16,7 @@ const content = `# TOTYM Finance
 - Credentials: Intuit QuickBooks Online Level 2 Certified ProAdvisor; Intuit QuickBooks Payroll Certified ProAdvisor
 - Location: Mason, Ohio, United States
 - Service area: United States
-- Phone: +1-513-360-8842
+- Phone: +1-301-928-8165
 - Email: yinks@totymservices.com
 - Pricing: Fixed monthly or project pricing is provided in writing after a free 30-minute consultation.
 

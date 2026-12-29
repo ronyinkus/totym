@@ -80,10 +80,10 @@ export default function ContactPage() {
                   Prefer to call?
                 </h3>
                 <a
-                  href="tel:+15133608842"
+                  href="tel:+13019288165"
                   className="text-sm text-brand-blue-mid hover:text-brand-blue font-medium"
                 >
-                  513-360-8842
+                  301-928-8165
                 </a>
               </div>
 
